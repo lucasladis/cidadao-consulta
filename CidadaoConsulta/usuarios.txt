@@ -1,0 +1,18 @@
+CIDADÃO CONSULTA — Projeto Integrador I — Etapa 4
+====================================================
+
+Login de teste (gravados no banco pelo script cidadao_consulta.sql)
+-----------------------------------------------------------------------
+Perfil            Login        Senha
+Administrador     admin        admin123
+Enfermeiro        enfermeira   enf123
+Recepcionista     recepcao     rec123
+Agente de Saúde   agente       agt123
+
+(O usuário "beatriz" está cadastrado como inativo, para testar a mensagem
+de bloqueio de acesso.)
+
+
+---------------
+Todos os dados (usuários, guias/consultas, histórico de movimentações e
+notificações) agora residem no banco de dados MySQL "cidadao_consulta".
