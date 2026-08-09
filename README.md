@@ -34,3 +34,6 @@ O Cidadão Consulta tem como objetivo apoiar unidades de saúde no controle das 
 - **Gerenciamento de usuários:** cadastro, edição e definição de permissões de acesso, restrito ao perfil Administrador.
 - **Visão simplificada do Agente de Saúde:** interface reduzida com as ações essenciais (avisos, confirmar entrega e histórico) para o acompanhamento domiciliar.
 - **Persistência em banco de dados:** todas as informações (usuários, consultas, movimentações e notificações) são armazenadas em um banco MySQL, acessado via JDBC.
+
+
+# Teste de alteração de commit
